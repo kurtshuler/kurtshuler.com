@@ -3,11 +3,6 @@ title: "Kindle Book to PDF or EPUB on a Mac, Using Parallels"
 slug: "kindle-book-to-pdf-or-epub-on-mac-with-parallels"
 date: 2026-11-28
 draft: false
-build:
-  list: never
-  render: always
-sitemap:
-  disable: true
 description: "A step-by-step tutorial for turning a Kindle book you bought into a DRM-free PDF or EPUB on an Apple Silicon Mac: Windows 11 ARM in Parallels for two steps, the Kindle 1.1.5634 app installed by hand, Satsuoni's DeDRM_tools v10.0.35 archiver, and Calibre with the KFX Input plugin. Every click, with screenshots."
 summary: "Every guide says the Windows Kindle app won't run on an Apple Silicon Mac. The Microsoft Store refuses to install it, but the app works fine if you install it another way. Here is every step, with screenshots, from an empty Parallels VM to a PDF or EPUB on your Mac."
 tags: ["kindle", "calibre", "dedrm", "ebooks", "pdf", "epub", "mac", "parallels"]

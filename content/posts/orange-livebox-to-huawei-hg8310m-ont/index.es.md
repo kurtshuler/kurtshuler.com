@@ -13,7 +13,7 @@ showTableOfContents: true
 showHero: false
 ---
 
-{{< figure src="featured.jpg" figureClass="fig-right fig-40" alt="Un pequeño ONT Huawei HG8310M blanco en una balda del armario de red, con las luces de power, PON y LAN encendidas" caption="El resultado: un ONT Huawei HG8310M de 15 euros donde antes estaba el Livebox." >}}
+{{< figure src="featured.jpg" figureClass="fig-right fig-40" alt="Una pequeña ONT Huawei HG8310M blanca en una balda del armario de red, con las luces de power, PON y LAN encendidas" caption="El resultado: una ONT Huawei HG8310M de 15 euros donde antes estaba el Livebox." >}}
 
 Durante tres años el Livebox 6 de Orange España estuvo en una balda de mi armario de red haciendo exactamente una cosa útil: convertir luz en Ethernet. Todo lo demás que hacía estorbaba. Era un segundo router delante de mi gateway UniFi UDM Pro Max (doble NAT), emitía Wi-Fi quisiera yo o no, y una semana de agosto lo pillé anunciando una copia de mi SSID de IoT fuera de mi cortafuegos. El 2 de noviembre de 2026 le quité la fibra y la enchufé a una Huawei HG8310M de segunda mano, un terminal óptico de red (ONT) de 15 euros sin router dentro. Pasaron 42 minutos entre el primer ping perdido y una IP pública funcionando, y el Livebox está ahora en un cajón.
 
