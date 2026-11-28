@@ -128,7 +128,7 @@ cd C:\DeDRM_tools
 .\MSIXKFXArchiver_x64_1_5634.exe
 ```
 
-When it finishes, a new `archived_kfx` folder holds one `.kfx-zip` per book.
+When it finishes, a new `archived_kfx` folder holds one `.kfx-zip` per downloaded book.
 
 {{< figure src="img/10-dedrm-tools-folder.jpg" alt="DeDRM_tools folder showing the archiver, archived_kfx and the key files" caption="Run the archiver; it creates archived_kfx. This is the step nobody had published working on an Apple Silicon Mac." >}}
 
