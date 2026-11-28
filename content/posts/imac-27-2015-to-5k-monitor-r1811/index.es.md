@@ -17,7 +17,7 @@ Así convertí un iMac de 27 pulgadas de finales de 2015, comprado por 120 euros
 
 Se basa en el trabajo de la comunidad del [hilo DIY 5K Monitor Success de MacRumors](https://forums.macrumors.com/threads/diy-5k-monitor-success.2253100/).
 
-{{< figure src="img/2015-imac-27.jpg" alt="Un iMac de 27 pulgadas de finales de 2015 sobre una sábana blanca, con la pantalla apagada" caption="De esto: el \"Mystery Mac\", un iMac 27 de 2015 con la placa lógica muerta, 120 euros puesto en casa." figureClass="fig-right fig-40" >}}
+{{< pair src1="img/2015-imac-27.jpg" alt1="Un iMac de 27 pulgadas de finales de 2015 sobre una sábana blanca, con la pantalla apagada" cap1="De esto: el \"Mystery Mac\", un iMac 27 de 2015 con la placa lógica muerta, 120 euros puesto en casa." src2="featured.jpg" alt2="El panel 5K del iMac de 27 pulgadas fuera de su carcasa, encendido como monitor con una vista de la Tierra desde un satélite" cap2="A esto: el mismo panel 5K funcionando como monitor." >}}
 
 ## Gracias a la comunidad DIY 5K
 

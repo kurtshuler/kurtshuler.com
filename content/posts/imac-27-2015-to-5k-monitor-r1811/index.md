@@ -17,7 +17,7 @@ This is how I converted a 120 euro ($140) Late 2015 iMac 27 inch into a 5K monit
 
 It is based on the work of the community at the [MacRumors DIY 5K Monitor Success thread](https://forums.macrumors.com/threads/diy-5k-monitor-success.2253100/).
 
-{{< figure src="img/2015-imac-27.jpg" alt="A Late 2015 27-inch iMac on a white sheet, screen off" caption="From this: the \"Mystery Mac\", a 2015 iMac 27 with a dead logic board, 120 euros delivered." figureClass="fig-right fig-40" >}}
+{{< pair src1="img/2015-imac-27.jpg" alt1="A Late 2015 27-inch iMac on a white sheet, screen off" cap1="From this: the \"Mystery Mac\", a 2015 iMac 27 with a dead logic board, 120 euros delivered." src2="featured.jpg" alt2="The 27-inch iMac 5K panel out of its case, lit up as a monitor showing a satellite view of the Earth" cap2="To this: the same 5K panel working as a monitor." >}}
 
 ## Thank you to the DIY 5K community
 

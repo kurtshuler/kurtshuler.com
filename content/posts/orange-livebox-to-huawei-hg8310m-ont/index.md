@@ -13,6 +13,8 @@ showTableOfContents: true
 showHero: false
 ---
 
+{{< figure src="featured.jpg" figureClass="fig-right fig-40" alt="A small white Huawei HG8310M ONT on a network shelf with its power, PON and LAN lights on" caption="The end result: a 15 euro Huawei HG8310M ONT where the Livebox used to be." >}}
+
 For three years the Orange España Livebox 6 sat on a shelf in my network closet doing exactly one useful thing: converting light into Ethernet. Everything else it did was in the way. It was a second router in front of my UniFi UDM Pro Max gateway (double NAT), it ran its own Wi-Fi radios whether I wanted them or not, and one week in August I caught it broadcasting a copy of my IoT SSID outside my firewall. On 2 November 2026 I pulled the fiber out of it and plugged it into a second-hand Huawei HG8310M, a 15 euro optical network terminal (ONT) with no router inside at all. It took 42 minutes from first lost ping to a working public lease, and the Livebox is now in a drawer.
 
 This post is the write-up I wished existed when I started: what Orange España actually requires on the wire, what you must copy from the Livebox before you unplug it, which ONT to buy, and the one setting that is wrong in most of the forum guides.

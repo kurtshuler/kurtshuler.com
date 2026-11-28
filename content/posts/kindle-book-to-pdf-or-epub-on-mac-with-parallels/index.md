@@ -16,6 +16,8 @@ showTableOfContents: true
 showHero: false
 ---
 
+{{< figure src="featured.jpg" figureClass="fig-right fig-50" alt="A Pride and Prejudice PDF open in Preview, with the same book as an EPUB in a narrow e-book viewer window in front" caption="Where this ends up: a book you bought, as a PDF and an EPUB on your Mac." >}}
+
 I bought a textbook on Amazon. It was not cheap. Then I tried to read it the way I read everything else (on a big screen, next to my notes, in a PDF reader I can search and annotate) and found out I couldn't. It only opens in Amazon's Kindle app.
 
 The free tools that fix this all assume a Windows PC with an Intel or AMD processor. I have an Apple Silicon Mac. Every guide I found said the new Kindle app does not run on Windows for ARM, which is what an Apple Silicon Mac runs in a virtual machine. It turns out that is only half true. The Microsoft Store refuses to install it, but the app itself works fine if you install it another way. This post is every step, in order, with screenshots.
