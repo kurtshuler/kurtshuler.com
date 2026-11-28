@@ -30,7 +30,7 @@ Because nothing free can read its books anymore. The current Kindle for Mac app 
 
 ## Why Parallels and not UTM?
 
-I tried UTM first. At its core, UTM is a QEMU instruction set simulator that runs x86 code in its emulate mode. I downloaded the normal Windows 11 installer, and UTM ran it in "Emulate" mode, which simulates an Intel processor in software. It was unusably slow. Apple Silicon can only run the ARM version of Windows at full speed, and ARM Windows runs Intel apps through a built-in translator called Prism. Parallels sets up ARM Windows for you, automatically, and has a 14-day free trial. UTM in "Virtualize" mode with an ARM Windows installer should also work, but I haven't tested it.
+I tried UTM first. UTM is a front end for QEMU, which in "Emulate" mode runs Intel code in software. I downloaded the normal Windows 11 installer, and it was unusably slow. Apple Silicon can only run the ARM version of Windows at full speed, and ARM Windows runs Intel apps through a built-in translator called Prism. Parallels sets up ARM Windows for you, automatically, and has a 14-day free trial. UTM in "Virtualize" mode with an ARM Windows installer should also work, but I haven't tested it.
 
 ## What do you need?
 
